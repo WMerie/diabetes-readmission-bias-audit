@@ -7,7 +7,7 @@ Predicting 30-day hospital readmission risk with Logistic Regression, then audit
 
 A model can look statistically "good" overall while still performing unevenly across patient groups. This project was built to explore that gap directly: train a realistic clinical prediction model, then evaluate not just *how well* it performs, but *how fairly*.
 
-Full write-up: [LinkedIn article link]
+Full write-up: [ https://www.linkedin.com/posts/wroud-mrae-99b857165_github-wmeriediabetes-readmission-bias-audit-activity-7493295073837727745-Q1WS?utm_source=share&utm_medium=member_ios&rcm=ACoAACd1eccB9iIZ6Xdwv5u9u7S1b-TEZuFkYKg ]
 
 ## Dataset
 
